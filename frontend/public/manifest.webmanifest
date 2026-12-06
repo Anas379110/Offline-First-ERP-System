@@ -1,0 +1,9 @@
+{
+  "name": "Offline-First ERP",
+  "short_name": "Offline ERP",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1c2b",
+  "theme_color": "#16324F",
+  "icons": []
+}

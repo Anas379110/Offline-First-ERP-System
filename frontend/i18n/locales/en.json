@@ -1,0 +1,110 @@
+{
+  "app": {
+    "name": "Offline-First ERP",
+    "tagline": "Works fully offline, syncs when you are back"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "customers": "Customers",
+    "invoices": "Invoices",
+    "expenses": "Expenses",
+    "sync": "Sync",
+    "logout": "Log out"
+  },
+  "auth": {
+    "login": "Log in",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Log in",
+    "error": "Invalid username or password",
+    "title": "Sign in to your workspace"
+  },
+  "common": {
+    "add": "Add",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "actions": "Actions",
+    "name": "Name",
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "date": "Date",
+    "total": "Total",
+    "status": "Status",
+    "loading": "Loading…",
+    "empty": "Nothing here yet",
+    "queued": "Saved offline — will sync when you are back online",
+    "created": "Saved"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "products": "Products",
+    "customers": "Customers",
+    "posted": "Posted invoices",
+    "draft": "Draft invoices",
+    "sales_total": "Total sales",
+    "sales_month": "Sales this month",
+    "expenses": "Total expenses",
+    "low_stock": "Low stock (≤5)",
+    "synced": "Synced offline ops"
+  },
+  "products": {
+    "title": "Products",
+    "add": "New product",
+    "sku": "SKU",
+    "name": "Name (EN)",
+    "name_ar": "Name (AR)",
+    "price": "Price",
+    "stock": "Stock",
+    "active": "Active"
+  },
+  "customers": {
+    "title": "Customers",
+    "add": "New customer"
+  },
+  "invoices": {
+    "title": "Invoices",
+    "add": "New invoice",
+    "number": "Number",
+    "customer": "Customer",
+    "issue_date": "Issue date",
+    "notes": "Notes",
+    "lines": "Lines",
+    "product": "Product",
+    "qty": "Qty",
+    "unit_price": "Unit price",
+    "line_total": "Line total",
+    "add_line": "Add line",
+    "post": "Post",
+    "cancel_invoice": "Cancel",
+    "draft": "Draft",
+    "posted": "Posted",
+    "cancelled": "Cancelled",
+    "post_now": "Post immediately"
+  },
+  "expenses": {
+    "title": "Expenses",
+    "add": "New expense",
+    "expense_title": "Title",
+    "category": "Category",
+    "amount": "Amount"
+  },
+  "sync": {
+    "title": "Sync",
+    "online": "Online",
+    "offline": "Offline",
+    "pending": "Pending operations",
+    "last": "Last sync",
+    "never": "Never",
+    "now": "Sync now",
+    "syncing": "Syncing…",
+    "outbox": "Outbox",
+    "op_entity": "Entity",
+    "op_action": "Action",
+    "op_result": "State",
+    "server_counts": "Server: {applied} applied · {duplicates} duplicates · {errors} errors",
+    "explain": "While offline, every change is stored here with its own ID and pushed when the connection returns. The server applies each operation once, even if a push is retried."
+  }
+}

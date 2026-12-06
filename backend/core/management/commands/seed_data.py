@@ -1,4 +1,4 @@
-"""Seed demo-free sample data: a catalog, customers and two invoices.
+"""Seed the initial sample data: a catalog, customers and two invoices.
 
 Idempotent: skips when products already exist.
 """
